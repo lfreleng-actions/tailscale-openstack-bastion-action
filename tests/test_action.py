@@ -17,7 +17,7 @@ def test_action_yaml_exists():
 def test_action_yaml_valid():
     """Test that action.yaml is valid YAML."""
     action_path = Path(__file__).parent.parent / "action.yaml"
-    with open(action_path, "r") as f:
+    with open(action_path) as f:
         data = yaml.safe_load(f)
 
     assert isinstance(data, dict), "action.yaml should contain a dictionary"
@@ -30,7 +30,7 @@ def test_action_yaml_valid():
 def test_action_has_required_inputs():
     """Test that action.yaml has required inputs."""
     action_path = Path(__file__).parent.parent / "action.yaml"
-    with open(action_path, "r") as f:
+    with open(action_path) as f:
         data = yaml.safe_load(f)
 
     inputs = data.get("inputs", {})
