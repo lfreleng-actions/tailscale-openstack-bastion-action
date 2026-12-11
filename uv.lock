@@ -1124,7 +1124,7 @@ wheels = [
 
 [[package]]
 name = "python-openstackclient"
-version = "10.6.0"
+version = "10.7.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "cliff" },
@@ -1138,9 +1138,9 @@ dependencies = [
     { name = "requests" },
     { name = "stevedore" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/77/8f/7db6475d80e19ad8436c9a59c7cc97f369a5e882aa1310f9ac6d13577d94/python_openstackclient-10.6.0.tar.gz", hash = "sha256:abca80ab04e40c3045dcedeff55620b58ceb1a5cdb96f437be79f4add64d11b6", size = 1079914, upload-time = "2026-11-25T10:12:38.362Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/19/29/6710f4a4b62dd96736d5dc1f6e38686aa0681ae5a448865612555357c837/python_openstackclient-10.7.0.tar.gz", hash = "sha256:91e13a6851459921feab9762ddf5dc697cad344f88b36d61a22140a3713e6291", size = 1082154, upload-time = "2026-11-30T10:20:03.471Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/f1/4c/f07d686c9de4ec934196eee77c8963ae1c3c16a47764c2c8a866c7e5f0dd/python_openstackclient-10.6.0-py3-none-any.whl", hash = "sha256:1b1f321820fb7a9f94f8119cd80827ab2e55da1afbff2eb8eb50f570d65f3d1c", size = 1350974, upload-time = "2026-11-25T10:12:37.058Z" },
+    { url = "https://files.pythonhosted.org/packages/31/6b/5ba243734ab01b145db188f390ab6274cde82c06a2c3a626aaebbe740397/python_openstackclient-10.7.0-py3-none-any.whl", hash = "sha256:8a13d2bf57a99e3bb4501658ddaafb09e0a9438ed73c7255b3ebdc18c399c14d", size = 1353150, upload-time = "2026-11-30T10:20:01.936Z" },
 ]
 
 [[package]]
